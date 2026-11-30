@@ -45,7 +45,7 @@ Load a FEN (Forsyth-Edwards Notation) string from any chess puzzle. The GUI auto
 
 ### 🔗 Ready to play the best engine?
 
-[![Get GUI](https://img.shields.io/badge/♟️_GET_GUI-0F2027?style=for-the-badge&logoColor=white)](https://share.google/NBovmyfjAVAMDug4L)
+[![Get GUI](https://img.shields.io/badge/♟️_GET_GUI-0F2027?style=for-the-badge&logoColor=white)](https://share.google/yQpMYIBUTyxwReTX5)
 
 </div>
 
@@ -78,7 +78,7 @@ When you make a move, the main thread sends a message to the Web Worker. The wor
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-2C5364?style=for-the-badge&logoColor=white)](https://share.google/NBovmyfjAVAMDug4L)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-2C5364?style=for-the-badge&logoColor=white)](https://share.google/yQpMYIBUTyxwReTX5)
 
 </div>
 
@@ -131,7 +131,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start playing today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/NBovmyfjAVAMDug4L)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/yQpMYIBUTyxwReTX5)
 
 <sub>Crafted with precision and ❤️ by the Stockfish Chess Web GUI community</sub>
 
